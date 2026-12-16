@@ -1,4 +1,4 @@
 ---
 layout: default
 ---
-<meta http-equiv="refresh" content="0; url=/2026/">
+<meta http-equiv="refresh" content="0; url=/2027/">
