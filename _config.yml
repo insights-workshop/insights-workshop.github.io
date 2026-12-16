@@ -27,6 +27,7 @@ url: http://insights-workshop.github.io # the base hostname & protocol for your 
 
 include:
   - _pages
+  - _pages/2027/
   - _pages/2026/
   - _pages/2025/
   - _pages/2024/
